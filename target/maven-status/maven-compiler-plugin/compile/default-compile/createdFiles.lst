@@ -1,0 +1,10 @@
+db\Conexion.class
+repository\PrestamoRepository.class
+Main.class
+model\Autor.class
+model\Libro.class
+repository\LibroRepository.class
+model\Prestamo.class
+repository\SocioRepository.class
+model\Socio.class
+repository\AutorRepository.class
