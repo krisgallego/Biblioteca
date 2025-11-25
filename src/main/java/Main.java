@@ -197,7 +197,7 @@ public class Main {
 
         if (autorId == 0) {
             registrarAutor();
-            System.out.print("Ingrese otra ves el ID del autor que ha creado: ");
+            System.out.print("Ingresa otra ves el ID del autor que has creado: ");
             autorId = scanner.nextInt();
             scanner.nextLine();
         }
@@ -236,7 +236,7 @@ public class Main {
 
         Libro l = libroRepo.buscarPorIsbn(isbn);
         if (l == null) {
-            System.out.println("No existe ese libro.");
+            System.out.println("No existe ese libro");
             return;
         }
 
@@ -390,7 +390,6 @@ public class Main {
             System.out.println("3. Listar prestamos activos");
             System.out.println("4. Listar prestamos por socio");
             System.out.println("5. Volver");
-            System.out.print("Seleccione: ");
 
             opcion = scanner.nextInt();
             scanner.nextLine();

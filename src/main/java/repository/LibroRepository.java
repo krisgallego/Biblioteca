@@ -35,7 +35,7 @@ public class LibroRepository {
             preparedStatement.setInt(6, libro.getCantidadDisponible());
 
             preparedStatement.executeUpdate();
-            System.out.println("Libro insertado correctamente.");
+            System.out.println("Libro ha sido insertado correctamente");
 
         } catch (Exception e) {
             e.printStackTrace();
@@ -122,7 +122,7 @@ public class LibroRepository {
             int filas = preparedStatement.executeUpdate();
 
             if (filas > 0) {
-                System.out.println("Libro actualizado correctamente.");
+                System.out.println("Libro ha sido actualizado correctamente");
             }
 
         } catch (Exception e) {
@@ -151,7 +151,7 @@ public class LibroRepository {
 
     public void eliminarLibro(String isbn) {
         if (tienePrestamosActivos(isbn)) {
-            System.out.println("No se puede eliminar: el libro tiene préstamos activos.");
+            System.out.println("El libro no se puede eliminar porque tiene préstamos activos");
             return;
         }
 
@@ -166,7 +166,7 @@ public class LibroRepository {
             if (filas > 0) {
                 System.out.println("Libro eliminado.");
             } else {
-                System.out.println("No se encontró el libro.");
+                System.out.println("No se ha encontrado el libro");
             }
 
         } catch (Exception e) {

@@ -126,7 +126,7 @@ public class SocioRepository {
         int filas = preparedStatement.executeUpdate();
 
         if (filas > 0) {
-            System.out.println("Socio actualizado.");
+            System.out.println("Socio actualizado");
         }
 
     } catch (Exception e) {
@@ -156,7 +156,7 @@ public class SocioRepository {
 
     public void eliminarSocio(int socioId) {
         if (tienePrestamosPendientes(socioId)) {
-            System.out.println("No se puede dar de baja: el socio tiene préstamos pendientes.");
+            System.out.println("No se puede dar el socio tiene prestamos pendientes");
             return;
         }
         String sql = "DELETE FROM socios WHERE id = ?";
@@ -168,7 +168,7 @@ public class SocioRepository {
         int filas = preparedStatement.executeUpdate();
 
         if (filas > 0) {
-            System.out.println("Socio eliminado.");
+            System.out.println("Socio eliminado");
         }
 
     } catch (Exception e) {

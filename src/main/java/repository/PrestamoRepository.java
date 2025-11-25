@@ -23,7 +23,7 @@ public class PrestamoRepository {
 
         int filas = preparedStatementUpd.executeUpdate();
         if (filas == 0) {
-            System.out.println("No hay ejemplares disponibles para ese libro.");
+            System.out.println("No hay ejemplares disponibles para ese libro");
             return;
         }
 
@@ -34,7 +34,7 @@ public class PrestamoRepository {
         preparedStatementIns.setDate(4, fechaPrevista);
         preparedStatementIns.executeUpdate();
 
-        System.out.println("Préstamo registrado correctamente.");
+        System.out.println("Prestamo ha sido registrado correctamente");
 
     } catch (Exception e) {
         e.printStackTrace();
@@ -53,7 +53,7 @@ public class PrestamoRepository {
         ResultSet resultSet = preparedStatementGet.executeQuery();
 
         if (!resultSet.next()) {
-            System.out.println("No se encontró préstamo activo con ese ID.");
+            System.out.println("No se ha encontrado el prestamo activo con ese ID");
             return;
         }
 
@@ -68,7 +68,7 @@ public class PrestamoRepository {
         preparedStatementUpdPrestUpdLibro.setString(1, isbn);
         preparedStatementUpdPrestUpdLibro.executeUpdate();
 
-        System.out.println("Libro devuelto correctamente.");
+        System.out.println("Libro ha sido devuelto correctamente");
 
     } catch (Exception e) {
         e.printStackTrace();
