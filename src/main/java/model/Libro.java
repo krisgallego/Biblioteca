@@ -4,15 +4,15 @@ public class Libro {
     private String isbn;
     private String titulo;
     private Integer autorId;
-    private Integer añoPublicacion;
+    private Integer anoPublicacion;
     private Integer cantidadTotal;
     private Integer cantidadDisponible;
 
-    public Libro(String isbn, String titulo, Integer autorId, Integer añoPublicacion, int cantidadTotal, int cantidadDisponible) {
+    public Libro(String isbn, String titulo, Integer autorId, Integer anoPublicacion, int cantidadTotal, int cantidadDisponible) {
         this.isbn = isbn; 
         this.titulo = titulo; 
         this.autorId = autorId; 
-        this.añoPublicacion = añoPublicacion;
+        this.anoPublicacion = anoPublicacion;
         this.cantidadTotal = cantidadTotal; 
         this.cantidadDisponible = cantidadDisponible;
     } 
@@ -30,7 +30,7 @@ public class Libro {
     }
 
     public Integer getAñoPublicacion() { 
-        return añoPublicacion; 
+        return anoPublicacion; 
     }
 
     public Integer getCantidadTotal() { 
@@ -50,7 +50,7 @@ public class Libro {
     }
 
     public void setAñoPublicacion(Integer año) { 
-        this.añoPublicacion = año; 
+        this.anoPublicacion = año; 
     }
 
     public void setCantidadTotal(Integer total) { 

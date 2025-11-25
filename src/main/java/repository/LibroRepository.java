@@ -11,7 +11,7 @@ import model.Libro;
 
 public class LibroRepository {
     public void insertarLibro(Libro libro) {
-        String sql = "INSERT INTO libros (isbn, titulo, autor_id, año_publicacion, cantidad_total, cantidad_disponible) VALUES (?, ?, ?, ?, ?, ?)";
+        String sql = "INSERT INTO libros (isbn, titulo, autor_id, ano_publicacion, cantidad_total, cantidad_disponible) VALUES (?, ?, ?, ?, ?, ?)";
         try (Connection connection = Conexion.getConnection()) {
 
         PreparedStatement preparedStatement = connection.prepareStatement(sql);
@@ -56,7 +56,7 @@ public class LibroRepository {
                     resultSet.getString("isbn"),
                     resultSet.getString("titulo"),
                     resultSet.getInt("autor_id"),
-                    resultSet.getInt("año_publicacion"),
+                    resultSet.getInt("ano_publicacion"),
                     resultSet.getInt("cantidad_total"),
                     resultSet.getInt("cantidad_disponible")
                 );
@@ -82,7 +82,7 @@ public class LibroRepository {
                     resultSet.getString("isbn"),
                     resultSet.getString("titulo"),
                     resultSet.getInt("autor_id"),
-                    resultSet.getInt("año_publicacion"),
+                    resultSet.getInt("ano_publicacion"),
                     resultSet.getInt("cantidad_total"),
                     resultSet.getInt("cantidad_disponible")
                 ));
@@ -96,7 +96,7 @@ public class LibroRepository {
     }
 
     public void actualizarLibro(Libro libro) {
-        String sql = "UPDATE libros SET titulo = ?, autor_id = ?, año_publicacion = ?, cantidad_total = ?, cantidad_disponible = ? WHERE isbn = ?";
+        String sql = "UPDATE libros SET titulo = ?, autor_id = ?, ano_publicacion = ?, cantidad_total = ?, cantidad_disponible = ? WHERE isbn = ?";
         try (Connection connection = Conexion.getConnection()) {
 
         PreparedStatement preparedStatement = connection.prepareStatement(sql);
